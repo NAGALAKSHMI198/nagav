@@ -14,7 +14,7 @@ const educationData = [
     institution: 'Aurobindo International School (CBSE),Trichy',
     degree: 'Higher Secondary (HSC)',
     year: '2022',
-    score: 'Score: '76'
+    score: 'Score: 76'
   },
 ];
 
