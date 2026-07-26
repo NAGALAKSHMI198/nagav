@@ -8,13 +8,13 @@ const educationData = [
     institution: 'Dhanalakshmi Srinivasan Engineering College, Perambalur',
     degree: 'Bachelor of Technology in Artificial Intelligence and Data Science',
     year: '2022-2026',
-    score: 'CGPA: 8.0'
+    score: 'CGPA: 8.6'
   },
   {
-    institution: 'Boiler Plant Boys HSS, Trichy',
+    institution: 'Aurobindo International School (CBSE),Trichy',
     degree: 'Higher Secondary (HSC)',
     year: '2022',
-    score: 'Score: 50%'
+    score: 'Score: '76'
   },
 ];
 
